@@ -1,0 +1,33 @@
+{
+  "employee": [
+    {
+      "name": "Sanika Katkar",
+      "email": "sanika@example.com",
+      "phone": "9876543210",
+      "department": "Computer Science",
+      "designation": "Java Full Stack Developer",
+      "salary": "450000",
+      "address": {
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "411001"
+      },
+      "id": "101"
+    },
+    {
+      "name": "Sanika Katkar",
+      "email": "katkarsanika385@gmail.com",
+      "phone": "9234567890",
+      "department": "Computer Science",
+      "designation": "Java Developer",
+      "salary": "200000",
+      "address": {
+        "city": "Pune",
+        "state": "Maharashtra",
+        "pincode": "123456"
+      },
+      "id": "l41gFl5YZyY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
